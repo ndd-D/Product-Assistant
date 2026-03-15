@@ -1,0 +1,379 @@
+{
+  "products": [
+    {
+      "product_id": "PHONE001",
+      "name": "Pro Max 旗舰手机",
+      "brand": "未来科技",
+      "category": "手机",
+      "price": 5999,
+      "original_price": 6499,
+      "specs": {
+        "screen": "6.7英寸 AMOLED 120Hz高刷屏",
+        "processor": "骁龙8 Gen3旗舰芯片",
+        "memory": "12GB+256GB",
+        "battery": "5000mAh大容量电池",
+        "charging": "67W有线快充 + 50W无线快充",
+        "camera": "1亿像素主摄 + 5000万超广角 + 潜望式长焦",
+        "system": "未来OS 4.0"
+      },
+      "features": [
+        "IP68级防水防尘",
+        "屏下指纹识别",
+        "NFC近场通信",
+        "红外遥控",
+        "立体声双扬声器"
+      ],
+      "stock_status": "有货",
+      "promotion": "限时优惠：下单立减500元，赠送原装手机壳",
+      "tags": ["旗舰", "拍照神器", "游戏手机"],
+      "common_questions": {
+        "续航": "中度使用可续航1.5天，重度使用6小时以上，支持快充40分钟充满",
+        "拍照": "1亿像素主摄，支持夜景模式、人像模式、专业模式，拍照效果在同价位领先",
+        "性能": "骁龙8 Gen3旗舰芯片，安兔兔跑分超200万，可流畅运行所有主流游戏",
+        "系统": "未来OS 4.0，支持AI助手、智能分屏、应用分身等功能"
+      }
+    },
+    {
+      "product_id": "PHONE002",
+      "name": "Lite 轻薄手机",
+      "brand": "未来科技",
+      "category": "手机",
+      "price": 2499,
+      "original_price": 2799,
+      "specs": {
+        "screen": "6.5英寸 OLED 90Hz屏幕",
+        "processor": "天玑900中端芯片",
+        "memory": "8GB+128GB",
+        "battery": "4500mAh",
+        "charging": "33W快充",
+        "camera": "6400万像素主摄 + 800万超广角",
+        "system": "未来OS 4.0"
+      },
+      "features": [
+        "轻薄设计，仅168g",
+        "3D曲面玻璃后壳",
+        "面部识别"
+      ],
+      "stock_status": "有货",
+      "promotion": "新品首发价，赠送耳机",
+      "tags": ["轻薄", "性价比", "学生机"],
+      "common_questions": {
+        "续航": "中度使用可续航1天，支持33W快充，1小时充满",
+        "拍照": "6400万像素主摄，满足日常拍照需求，支持夜景模式",
+        "性能": "天玑900芯片，日常使用流畅，可运行主流游戏（中画质）",
+        "重量": "仅168g，非常轻薄，手感舒适"
+      }
+    },
+    {
+      "product_id": "PHONE003",
+      "name": "Gaming 电竞手机",
+      "brand": "极客游戏",
+      "category": "手机",
+      "price": 4299,
+      "original_price": 4599,
+      "specs": {
+        "screen": "6.8英寸 AMOLED 165Hz电竞屏",
+        "processor": "骁龙8 Gen3 + 独立游戏芯片",
+        "memory": "16GB+512GB",
+        "battery": "6000mAh超大电池",
+        "charging": "120W超级快充",
+        "camera": "5000万像素主摄 + 1300万超广角",
+        "system": "游戏定制OS"
+      },
+      "features": [
+        "独立游戏芯片",
+        "主动散热系统",
+        "游戏肩键",
+        "RGB灯效",
+        "4D游戏震感"
+      ],
+      "stock_status": "有货",
+      "promotion": "买就送游戏手柄和电竞耳机",
+      "tags": ["电竞", "游戏手机", "高性能"],
+      "common_questions": {
+        "续航": "6000mAh超大电池，游戏续航6-8小时，120W快充15分钟充50%",
+        "性能": "骁龙8 Gen3 + 独立游戏芯片，游戏性能顶级，支持165Hz高帧率",
+        "散热": "主动散热系统，长时间游戏不降频，保持高性能输出",
+        "游戏体验": "165Hz电竞屏，游戏肩键，4D震感，RGB灯效，游戏体验极佳"
+      }
+    },
+    {
+      "product_id": "EARPHONE001",
+      "name": "Pro 真无线降噪耳机",
+      "brand": "音悦人生",
+      "category": "耳机",
+      "price": 899,
+      "original_price": 1099,
+      "specs": {
+        "type": "入耳式真无线",
+        "noise_cancelling": "主动降噪 -42dB",
+        "driver": "11mm动圈单元",
+        "battery": "耳机6小时 + 充电盒30小时",
+        "bluetooth": "蓝牙5.3",
+        "codec": "AAC/SBC/LDAC"
+      },
+      "features": [
+        "主动降噪",
+        "通透模式",
+        "智能感应",
+        "IP54防水",
+        "多设备连接"
+      ],
+      "stock_status": "有货",
+      "promotion": "限时8折，赠送硅胶耳塞套装",
+      "tags": ["降噪", "音质", "商务"],
+      "common_questions": {
+        "降噪效果": "主动降噪-42dB，可过滤90%环境噪音，通勤办公神器",
+        "续航": "降噪开启续航6小时，关闭续航8小时，配合充电盒总续航30小时",
+        "音质": "11mm大动圈单元，支持LDAC高清音频，音质出色",
+        "舒适度": "人体工学设计，佩戴舒适，长时间使用不累耳"
+      }
+    },
+    {
+      "product_id": "EARPHONE002",
+      "name": "Sport 运动耳机",
+      "brand": "音悦人生",
+      "category": "耳机",
+      "price": 399,
+      "original_price": 499,
+      "specs": {
+        "type": "挂耳式无线",
+        "noise_cancelling": "环境音模式",
+        "driver": "10mm动圈",
+        "battery": "耳机8小时",
+        "bluetooth": "蓝牙5.2",
+        "codec": "AAC/SBC"
+      },
+      "features": [
+        "IPX7防水",
+        "挂耳设计",
+        "环境音模式",
+        "运动检测"
+      ],
+      "stock_status": "有货",
+      "promotion": "运动季特惠，买二送一",
+      "tags": ["运动", "防水", "舒适"],
+      "common_questions": {
+        "防水": "IPX7级防水，跑步出汗、雨天使用都没问题",
+        "续航": "单次续航8小时，满足马拉松等长距离运动需求",
+        "舒适度": "挂耳设计，运动不掉落，轻量化仅25g",
+        "音质": "10mm动圈，低音强劲，适合运动音乐"
+      }
+    },
+    {
+      "product_id": "TABLET001",
+      "name": "Pro 创作平板",
+      "brand": "未来科技",
+      "category": "平板电脑",
+      "price": 3999,
+      "original_price": 4299,
+      "specs": {
+        "screen": "12.9英寸 Liquid视网膜屏",
+        "processor": "M2芯片",
+        "memory": "8GB+256GB",
+        "battery": "10000mAh",
+        "camera": "1200万像素广角 + 1000万超广角",
+        "system": "未来OS 平板版"
+      },
+      "features": [
+        "支持手写笔",
+        "支持键盘",
+        "桌面级应用",
+        "5G网络"
+      ],
+      "stock_status": "有货",
+      "promotion": "买平板送手写笔，限时优惠",
+      "tags": ["创作", "办公", "高端"],
+      "common_questions": {
+        "性能": "M2芯片，性能媲美笔记本，可流畅运行专业软件",
+        "屏幕": "12.9英寸Liquid视网膜屏，色彩准确，适合设计和创作",
+        "续航": "10000mAh电池，办公续航10小时，支持快充",
+        "生产力": "支持手写笔和键盘，桌面级应用，可替代轻办公笔记本"
+      }
+    },
+    {
+      "product_id": "TABLET002",
+      "name": "Lite 学习平板",
+      "brand": "未来科技",
+      "category": "平板电脑",
+      "price": 1499,
+      "original_price": 1799,
+      "specs": {
+        "screen": "10.5英寸 IPS屏幕",
+        "processor": "骁龙680",
+        "memory": "4GB+64GB",
+        "battery": "7000mAh",
+        "camera": "800万像素",
+        "system": "未来OS 学习版"
+      },
+      "features": [
+        "学生模式",
+        "护眼模式",
+        "家长管控",
+        "教育资源"
+      ],
+      "stock_status": "有货",
+      "promotion": "开学季特惠，赠送学习会员",
+      "tags": ["学习", "学生", "性价比"],
+      "common_questions": {
+        "性能": "骁龙680，满足网课、学习APP需求，流畅不卡顿",
+        "续航": "7000mAh，看网课续航8小时，一天一充",
+        "护眼": "护眼模式，过滤蓝光，长时间学习不伤眼",
+        "学习功能": "学生模式，家长管控，教育资源丰富，适合中小学学习"
+      }
+    },
+    {
+      "product_id": "LAPTOP001",
+      "name": "Pro 轻薄本",
+      "brand": "未来科技",
+      "category": "笔记本",
+      "price": 6999,
+      "original_price": 7499,
+      "specs": {
+        "screen": "14英寸 2.8K OLED屏",
+        "processor": "Intel i7-1360P",
+        "memory": "16GB LPDDR5",
+        "storage": "512GB NVMe SSD",
+        "graphics": "Intel Iris Xe",
+        "battery": "70Wh"
+      },
+      "features": [
+        "1.3kg超轻",
+        "100% sRGB色域",
+        "雷电4接口",
+        "指纹识别"
+      ],
+      "stock_status": "有货",
+      "promotion": "限时优惠500元，赠送笔记本包",
+      "tags": ["轻薄", "办公", "高性能"],
+      "common_questions": {
+        "性能": "Intel i7处理器，办公、设计、编程流畅运行",
+        "重量": "仅1.3kg，便携性极佳，适合经常出差",
+        "续航": "70Wh大电池，办公续航12小时，支持PD快充",
+        "屏幕": "2.8K OLED屏，100% sRGB色域，色彩准确，适合设计工作"
+      }
+    },
+    {
+      "product_id": "LAPTOP002",
+      "name": "Gaming 游戏本",
+      "brand": "极客游戏",
+      "category": "笔记本",
+      "price": 8999,
+      "original_price": 9499,
+      "specs": {
+        "screen": "15.6英寸 2K 165Hz电竞屏",
+        "processor": "Intel i7-13700H",
+        "memory": "16GB DDR5",
+        "storage": "1TB NVMe SSD",
+        "graphics": "RTX 4060 独立显卡",
+        "battery": "80Wh"
+      },
+      "features": [
+        "独立显卡",
+        "散热系统",
+        "RGB键盘",
+        "高刷屏"
+      ],
+      "stock_status": "有货",
+      "promotion": "游戏本特惠，送电竞鼠标和鼠标垫",
+      "tags": ["游戏", "高性能", "电竞"],
+      "common_questions": {
+        "性能": "i7处理器 + RTX 4060显卡，3A大作流畅运行，支持光追",
+        "散热": "双风扇五铜管散热，长时间游戏不降频",
+        "屏幕": "2K 165Hz电竞屏，高刷流畅，游戏体验极佳",
+        "扩展性": "双内存槽，双M.2接口，可自行升级"
+      }
+    },
+    {
+      "product_id": "ACCESSORY001",
+      "name": "快充充电宝",
+      "brand": "能量站",
+      "category": "配件",
+      "price": 199,
+      "original_price": 249,
+      "specs": {
+        "capacity": "20000mAh",
+        "output": "65W PD快充",
+        "input": "65W快充",
+        "ports": "2个USB-C + 1个USB-A",
+        "size": "15×7×2cm"
+      },
+      "features": [
+        "65W快充",
+        "可充笔记本",
+        "数显电量",
+        "可上飞机"
+      ],
+      "stock_status": "有货",
+      "promotion": "买充电宝送数据线",
+      "tags": ["快充", "便携", "大容量"],
+      "common_questions": {
+        "容量": "20000mAh，可充手机4-5次，笔记本1-2次",
+        "快充": "65W PD快充，支持笔记本、手机快充，自己也能快速充满",
+        "便携": "体积小巧，可上飞机，出差旅行必备",
+        "兼容性": "兼容主流品牌手机、笔记本、平板等设备"
+      }
+    },
+    {
+      "product_id": "ACCESSORY002",
+      "name": "无线充电器",
+      "brand": "能量站",
+      "category": "配件",
+      "price": 99,
+      "original_price": 129,
+      "specs": {
+        "power": "15W无线快充",
+        "protocol": "Qi标准",
+        "ports": "USB-C输入",
+        "size": "直径10cm"
+      },
+      "features": [
+        "15W快充",
+        "智能识别",
+        "过热保护",
+        "LED指示灯"
+      ],
+      "stock_status": "有货",
+      "promotion": "限时优惠30元",
+      "tags": ["无线充", "快充", "便捷"],
+      "common_questions": {
+        "充电速度": "15W无线快充，比普通无线充快50%",
+        "兼容性": "支持Qi标准，兼容iPhone、华为、小米等主流品牌",
+        "安全性": "过热保护、过充保护、异物检测，安全可靠",
+        "使用场景": "桌面、床头、办公室，随放随充，方便快捷"
+      }
+    }
+  ],
+  "policies": {
+    "return_policy": "7天无理由退货（商品完好、包装齐全、不影响二次销售）",
+    "warranty": "全国联保，主机1年保修，配件3个月保修",
+    "delivery": "现货订单24小时内发货，预售订单按页面提示时间发货",
+    "shipping_fee": "满99元包邮，不满99元运费10元",
+    "payment": "支持支付宝、微信支付、银联卡、花呗分期"
+  },
+  "faqs": {
+    "发货时间": "现货商品24小时内发货，您可在订单详情页查看物流信息",
+    "退换货流程": "登录APP→我的订单→选择订单→申请退货/换货→等待审核→寄回商品→退款/换货",
+    "保修政策": "全国联保，主机1年保修，配件3个月保修，非人为损坏免费维修",
+    "支付方式": "支持支付宝、微信支付、银联卡、花呗分期等多种支付方式",
+    "发票问题": "可在下单时选择开具电子发票，订单完成后自动发送到邮箱",
+    "物流查询": "登录APP→我的订单→查看物流，可实时查看快递进度"
+  },
+  "promotions": [
+    {
+      "name": "新用户专享",
+      "description": "新用户首单立减50元，满199元可用",
+      "valid_until": "2025-12-31"
+    },
+    {
+      "name": "满减活动",
+      "description": "满500减30，满1000减80，满2000减200",
+      "valid_until": "2025-12-31"
+    },
+    {
+      "name": "以旧换新",
+      "description": "旧机换新机，最高补贴1000元",
+      "valid_until": "2025-12-31"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+# =============================
+# Python
+# =============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =============================
+# Virtual environments
+# =============================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =============================
+# Environment & secrets
+# =============================
+.env.local
+.env.*.local
+*.env
+secrets.json
+**/credentials.json
+**/service_account.json
+
+# =============================
+# IDE / Editor
+# =============================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================
+# Logs & databases
+# =============================
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# =============================
+# Cache / temp
+# =============================
+.cache/
+*.tmp
+*.temp
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# =============================
+# LangChain / LangGraph
+# =============================
+.langgraph_checkpoint/
+checkpoints/
+
+# =============================
+# Jupyter
+# =============================
+.ipynb_checkpoints
+*.ipynb
+
+# =============================
+# OS
+# =============================
+.DS_Store
+.AppleDouble
+.LSOverride
+desktop.ini
